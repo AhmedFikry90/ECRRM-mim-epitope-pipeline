@@ -1,0 +1,10 @@
+# EXAMPLE list of MS-linked CNS proteins (UniProt accessions or NCBI protein IDs).
+# Replace with your own 11 proteins and double-check each accession.
+P02686   # MBP  - myelin basic protein
+Q16653   # MOG  - myelin oligodendrocyte glycoprotein
+P60201   # PLP1 - proteolipid protein 1
+P20916   # MAG  - myelin-associated glycoprotein
+P02511   # CRYAB - alpha-B crystallin
+Q13875   # MOBP - myelin-associated oligodendrocyte basic protein
+P23515   # OMG  - oligodendrocyte-myelin glycoprotein
+Q9NQ90   # ANO2 - anoctamin-2

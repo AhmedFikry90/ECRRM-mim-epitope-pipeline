@@ -1,0 +1,10 @@
+name: mimicry
+channels: [conda-forge, bioconda, defaults]
+dependencies:
+  - python>=3.9
+  - blast>=2.12
+  - clustalo
+  - pandas
+  - requests
+  - tabulate
+  - curl
