@@ -13,7 +13,7 @@ Finds regions of multiple sclerosis-linked CNS proteins that resemble viral prot
 
 ## Install
 ```bash
-git clone https://github.com/AhmedFikry90/mimicry-epitope-pipeline.git && cd mimicry-epitope-pipeline
+git clone https://github.com/AhmedFikry90/ECRRM-mim-epitope-pipeline.git && cd ECRRM-mim-epitope-pipeline
 conda env create -f environment.yml && conda activate mimicry
 ```
 
